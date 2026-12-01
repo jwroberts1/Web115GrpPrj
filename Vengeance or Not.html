@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero Quest - Vengeance?</title>
+    <link rel="stylesheet" href="volcano_css/style.css">
+    <style>
+        .hidden { display: none; }
+        .input-group { margin: 12px 0; }
+    </style>
+</head>
+<body>
+    <main id="game-container">
+        <h1>Vengeance or Not?</h1>
+        <p id="start"></p>
+
+        <div id="choice-container">
+            <button id="Vengeance">Yes — Swear Vengeance</button>
+            <button id="NoVengeance">No — Investigate First</button>
+        </div>
+
+        <p id="progress1"></p>
+
+        <div id="step1-input" class="input-group hidden">
+            <input type="text" id="answer" placeholder="Enter your answer here">
+            <button id="submit" class="small-btn">Submit</button>
+        </div>
+
+        <p id="progress2"></p>
+
+        <div id="step2-input" class="input-group hidden">
+            <input type="text" id="answer2" placeholder="Enter your answer here">
+            <button id="submit2" class="small-btn">Submit</button>
+        </div>
+
+        <p id="progress3"></p>
+
+        <div id="utility-container">
+            <button id="restart-btn" class="small-btn hidden">Play Again</button>
+            <button class="small-btn" onclick="window.location.href='index.html'">Back to Prologue</button>
+        </div>
+    </main>
+
+    <script defer src="Vengeance or Not.js"></script>
+</body>
+</html>
