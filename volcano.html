@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hero Quest - The Volcano</title>
+    <link rel="stylesheet" href="volcano_css/style.css">
+</head>
+<body>
+
+    <main id="game-container">
+        <h1>Hero Quest: The Volcano</h1>
+
+        <!-- Status Bar (Health, Cookie Attempts, JSON Save/Load) -->
+        <div id="status-bar">
+            <span>Health: <strong id="health-display">100</strong></span>
+            <span>Volcano Attempts: <strong id="attempts-display">1</strong></span>
+            <div>
+                <button id="save-btn" class="small-btn">Save Game</button>
+                <button id="load-btn" class="small-btn">Load Game</button>
+            </div>
+        </div>
+
+        <!-- Story Image + Hidden Hover Tooltip -->
+        <div id="image-wrapper">
+            <img id="story-image" src="volcano_images/DirkVolcano.jpg" alt="Volcano Scene">
+            <div id="image-tooltip" class="hidden">Hint: Look closely at your surroundings.</div>
+        </div>
+
+        <!-- Story Text Paragraphs -->
+        <p id="paragraph1">[Scene 1, Paragraph 1 will load here via JavaScript]</p>
+        <p id="paragraph2">[Scene 1, Paragraph 2 will load here via JavaScript]</p>
+        <p id="paragraph3">[Scene 1, Paragraph 3 will load here via JavaScript]</p>
+
+        <!-- Hidden QTE Countdown Timer (for Finale 3) -->
+        <div id="timer-display" class="hidden">
+            QUICK! Press <strong>SPACEBAR</strong> to dodge! Time left: <span id="timer-seconds">5</span>s
+        </div>
+
+        <!-- Hidden Text Input Box (for Adamantine Gate & Finale 1) -->
+        <div id="input-container" class="hidden">
+            <input type="text" id="puzzle-input" placeholder="Type your answer here...">
+            <button id="submit-input-btn">Submit Answer</button>
+            <p id="input-error"></p>
+        </div>
+
+        <!-- Main Choice Buttons -->
+        <div id="button-container">
+            <button id="choice1-btn">Choice 1</button>
+            <button id="choice2-btn">Choice 2</button>
+            <button id="choice3-btn" class="hidden">Choice 3</button>
+        </div>
+
+        <!-- Utility Buttons -->
+        <div id="utility-container">
+            <button id="review-clues-btn" class="small-btn">Review Clues</button>
+            <button id="restart-btn" class="small-btn" onclick="window.location.href='index.html'">Back to Prologue</button>
+        </div>
+
+        <!-- Dynamic Inventory & Adventure Log -->
+        <section id="panels-container">
+            <div class="panel">
+                <h3>Inventory</h3>
+                <ul id="inventory-list"></ul>
+            </div>
+            <div class="panel">
+                <h3>Adventure Log</h3>
+                <div id="adventure-log"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- External JavaScript file -->
+    <script src="volcano_script/volcano.js"></script>
+</body>
+</html>
